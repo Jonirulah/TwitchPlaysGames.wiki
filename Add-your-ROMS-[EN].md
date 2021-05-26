@@ -1,0 +1,2 @@
+- Simply go to the Documents/TwitchPlays-Storage/Roms and place your ROM file there. As easy as the photo. (Do not place zips,7z,rar whatever, in that case the emulator will give you an error) <br><br>
+<img src="https://i.gyazo.com/a47bc0caa72ff24bbf309c8e306f430a.png"></img>
