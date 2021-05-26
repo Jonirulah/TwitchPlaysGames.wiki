@@ -1,0 +1,2 @@
+- Simplemente ves a la carpeta Documents/TwitchPlays-Storage/Roms y pon el fichero de la ROM ahí. Es tan fácil como en la foto (no pongas ficheros .zip, .rar, .7z porque al abrirlos con el emulador te va a dar error).<br><br>
+<img src="https://i.gyazo.com/a47bc0caa72ff24bbf309c8e306f430a.png"></img>
